@@ -1,0 +1,63 @@
+{
+    "title": "Scrape restaurants details",
+    "description": "Please fill form to start",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "apiAccessToken": {
+            "title": "Account Api Token",
+            "type": "string",
+            "description": "Enter your account api token",
+            "editor": "textfield",
+            "prefill": "apify_api_8gTC........."
+        },
+        "city": {
+            "title": "City",
+            "type": "string",
+            "description": "City Name",
+            "editor": "textfield",
+            "prefill": "Tampa"
+        },
+        "state": {
+            "title": "State",
+            "type": "string",
+            "description": "State Name",
+            "editor": "textfield",
+            "prefill": "Florida"
+        },
+        "maxPlaceCount": {
+            "title": "Max places count",
+            "type": "integer",
+            "description": "Max places count to scrape and check reviews",
+            "editor": "number",
+            "minimum": 1,
+            "nullable": true
+        },
+        "maxReviewsCount": {
+            "title": "Max reviews count",
+            "type": "integer",
+            "description": "Max reviews count to scrape and check stop words",
+            "editor": "number",
+            "minimum": 1,
+            "nullable": false
+        },
+        "stopWords": {
+            "title": "Stop Words",
+            "type": "array",
+            "description": "Please enter the stop words here that you want filter reviews by them. Just return reviews that includes all stop words.",
+            "editor": "stringList",
+            "prefill": [
+                "answer",
+                "phone"
+            ]
+        }
+    },
+    "required": [
+        "apiAccessToken",
+        "city",
+        "state",
+        "maxPlaceCount",
+        "maxReviewsCount",
+        "stopWords"
+    ]
+}

@@ -1,0 +1,1 @@
+export const googleMapsActorId = 'compass~crawler-google-places';

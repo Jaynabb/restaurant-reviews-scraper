@@ -1,0 +1,68 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "filteredResults": {
+            "title": "Filtered Results",
+            "transformation": {
+                "fields": [
+                    "title",
+                    "category",
+                    "categories",
+                    "postalCode",
+                    "address",
+                    "phone",
+                    "emails",
+                    "website",
+                    "reviews",
+                    "googleMapUrl"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "category": {
+                        "label": "Category",
+                        "format": "text"
+                    },
+                    "categories": {
+                        "label": "Categories",
+                        "format": "text"
+                    },
+                    "postalCode": {
+                        "label": "Postal Code",
+                        "format": "text"
+                    },
+                    "address": {
+                        "label": "Address",
+                        "format": "text"
+                    },
+                    "phone": {
+                        "label": "Phone",
+                        "format": "text"
+                    },
+                    "emails": {
+                        "label": "Emails",
+                        "format": "text"
+                    },
+                    "website": {
+                        "label": "Website",
+                        "format": "text"
+                    },
+                    "reviews": {
+                        "label": "Reviews",
+                        "format": "array"
+                    },
+                    "googleMapUrl": {
+                        "label": "Google Map Url",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}
